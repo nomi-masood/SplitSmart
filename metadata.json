@@ -1,0 +1,7 @@
+{
+  "name": "SplitSmart AI",
+  "description": "An intelligent bill splitting app that parses receipts using Gemini and allows users to assign costs via natural language chat.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
